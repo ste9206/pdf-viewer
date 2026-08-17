@@ -1,0 +1,47 @@
+{
+    "name": "pdf-viewer",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "A React PDF viewer powered by react-pdf",
+    "engines": {
+        "node": ">=22.18.0"
+    },
+    "scripts": {
+        "start": "vite",
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "preview": "vite preview",
+        "lint": "eslint 'src/**/*.{ts,tsx}' --report-unused-disable-directives --fix",
+        "format": "prettier --write 'src/**/*.{ts,tsx,css,md}'",
+        "test:unit": "vitest run -c vitest.unit.config.ts",
+        "test:integration": "playwright test -c playwright-ct.config.ts --ui",
+        "test:integration:headless": "playwright test -c playwright-ct.config.ts"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "classnames": "^2.5.1",
+        "react": "^19.2.4",
+        "react-dom": "^19.2.4",
+        "react-pdf": "^10.4.1",
+        "react-router-dom": "7.16.0",
+        "tailwindcss": "^4.2.2",
+        "typescript": "^5.7.3",
+        "vite": "^6.0.7",
+        "zod": "^4.4.3"
+    },
+    "devDependencies": {
+        "@playwright/experimental-ct-react": "^1.59.1",
+        "@playwright/test": "^1.59.1",
+        "@tailwindcss/vite": "^4.2.2",
+        "@types/node": "^22.10.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "@vitejs/plugin-react": "^4.3.4",
+        "@vitest/coverage-v8": "^2.1.9",
+        "msw": "^2.7.0",
+        "playwright": "^1.60.0",
+        "prettier": "^3.8.1",
+        "vitest": "^2.1.8"
+    }
+}
